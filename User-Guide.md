@@ -2,8 +2,8 @@ Users currently can interact with Orpheus in three ways. Users can execute Orphe
 
 Here we introduce the basic Orpheus commands. For more details about each Orpheus interaction, please refer to `[TODO]`.
 
-### User Tutorials
-To start working on versioned datasets, users need to run `orpheus config` to set up OrpheusDB for the given user. To start off, use ths same username that was used during the PostgreSQL configuration -- this will initialize a OrpheusDB user with the same username. Following that, users can create new OrpheusDB usernames via the `create_user` command. Upon finishing, this new username will be pushed to the underlying data storage with a SUPERUSER privilege. Command `config` can also be used to login through created username and `whoami` is used to list the current username that is currently logged in.
+### User Configuration
+To start working on versioned datasets, users need to run `orpheus config` to set up OrpheusDB for the given user. To start off, use the same username that was used during the PostgreSQL configuration -- this will initialize a OrpheusDB user with the same username. Following that, users can create new OrpheusDB usernames via the `create_user` command. Upon finishing, this new username will be pushed to the underlying data storage with a SUPERUSER privilege. Command `config` can also be used to login through a created username and `whoami` is used to list the current username that is currently logged in.
 
 Please note here that OrpheusDB provides the most basic implementation for user information, i.e. there is no password protection. However, this feature is subject to change in future versions.
 ```
