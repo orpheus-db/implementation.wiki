@@ -1,4 +1,6 @@
 # OrpheusDB: Bolt-On Versioning for Relational Databases
+<img src= "http://orpheus-db.github.io/images/OrpheusDB101cropped.png" width=50% height= 50% />
+
 
 [OrpheusDB][orpheus] is a hosted system that supports _relational dataset version management_. OrpheusDB is built on top of standard relational databases (currently [PostgreSQL][postgressite]), thus it inherits much of the same benefits of relational databases, while also compactly storing, tracking, and recreating versions on demand, all very efficiently.
 
