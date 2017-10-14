@@ -11,6 +11,8 @@ orpheus config
 orpheus create_user
 orpheus whoami
 ```
+However, in order to connect the user interface to the Postgres, users currently need to specify the Postgres authentification information in the `setting.py` manually. We aim to fix this issue in the near future. 
+
 ### Initialize a Collaborative Versioned Dataset (CVD)
 The `init` command provides a mechanism to load a csv file into OrpheusDB as a CVD, with all the records as its first version (i.e., vid = 1). To let OrpheusDB know what is the schema for this dataset, user can provide a sample schema file through option `-s`. Each line in the schema file has the format `<attribute name>, <type of the attribute>`. In the following example, `protein.csv` file contains attributes such as `protein1`, `protein2` and `neighborhood`. The command below loads the `protein.csv` file into OrpheusDB as a CVD named `protein_interaction`, whose schema is indicated in the file ``protein_schema.csv`.
 
