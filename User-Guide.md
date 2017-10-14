@@ -50,9 +50,9 @@ To query against known version(s), the version number needs to be specified. In 
 SELECT neighborhood, fusion FROM VERSION 1,2 OF CVD protein_interaction;
 ```
 
-If version number is unknown, OrpheusDB supports queries where the desired version numbers are also identified. In the following examples, OrpheusDB will select all the version ids that have one or more records whose age is less than 25. It is worth noting that the `GROUP BY` clause is required to aggregate on version numbers.
+If version number is unknown, OrpheusDB supports queries where the desired version numbers are also identified. In the following examples, OrpheusDB will select all the version ids that have one or more records whose cooccurence is larger than 100. It is worth noting that the `GROUP BY` clause is required to aggregate on version numbers.
 ```
-SELECT vid FROM CVD protein_interaction WHERE age < 25 GROUP BY vid;
+SELECT vid FROM CVD protein_interaction WHERE cooccurence > 100 GROUP BY vid;
 ```
 Here are a couple other examples of SQL on versions:
 
