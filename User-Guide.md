@@ -1,6 +1,4 @@
-Users currently can interact with Orpheus in three ways. Users can execute Orpheus commands in a _terminal_ or in a _user interface_. The user interface, in addition, includes a _interactive version graph explorer_ that allows users to visualize the derivation relationship between versions. Moreover, users can select a set of versions via point-and-click, and apply various operations to these versions listed below the version graph. Last but not least, users can directly call Orpheus methods via _gRPC interface_. 
-
-Here we introduce the basic Orpheus commands. 
+Users currently can interact with Orpheus in three ways. Users can execute Orpheus commands in a _terminal_ or in a _user interface_. The user interface, in addition, includes a _interactive version graph explorer_ that allows users to visualize the derivation relationship between versions. Moreover, users can select a set of versions via point-and-click, and apply various operations to these versions listed below the version graph. Last but not least, users can directly call Orpheus methods via _gRPC interface_. Here we introduce the basic Orpheus commands. 
 
 <!-- For more details about each Orpheus interaction, please refer to `[TODO]`.
 `[Liqi] The following can be moved to a new Functionality page` -->
