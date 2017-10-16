@@ -1,7 +1,9 @@
 Users currently can interact with Orpheus in three ways. Users can execute Orpheus commands in a _terminal_ or in a _user interface_. The user interface, in addition, includes a _interactive version graph explorer_ that allows users to visualize the derivation relationship between versions. Moreover, users can select a set of versions via point-and-click, and apply various operations to these versions listed below the version graph. Last but not least, users can directly call Orpheus methods via _gRPC interface_. 
 
-Here we introduce the basic Orpheus commands. For more details about each Orpheus interaction, please refer to `[TODO]`.
-`[Liqi] The following can be moved to a new Functionality page`
+Here we introduce the basic Orpheus commands. 
+
+<!-- For more details about each Orpheus interaction, please refer to `[TODO]`.
+`[Liqi] The following can be moved to a new Functionality page` -->
 ### User Configuration
 To start working on versioned datasets, users need to run `orpheus config` to set up OrpheusDB for the given user. To start off, use the same username that was used during the PostgreSQL configuration -- this will initialize a OrpheusDB user with the same username. Following that, users can create new OrpheusDB usernames via the `create_user` command. Upon finishing, this new username will be pushed to the underlying data storage with a SUPERUSER privilege. Command `config` can also be used to login through a created username and `whoami` is used to list the current username that is currently logged in.
 
