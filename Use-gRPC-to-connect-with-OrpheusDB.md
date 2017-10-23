@@ -1,4 +1,4 @@
-Client applications can communicate with the gRPC protocol to use the OrpheusDB versioning functionality directly. An example of the client application can be found in `implementation/orpheus/grpc/db_client.py`. To start with, users can simply execute `python /orpheus/grpc/db_client.py` to see all of the supported requests and the returned results. 
+Client applications can communicate with the gRPC protocol to use the OrpheusDB versioning functionality directly. An example of the client application can be found in `implementation/orpheus/grpc/db_client.py`. To start with, users can simply execute `python orpheus/grpc/db_client.py` to see all of the supported requests and the returned results. 
 
 The details of each client request are described below. 
 <!--Note that although this example is written in Python, users can connect to gRPC using any programming language supported by gRPC to connect to OrpheusDB. -->
